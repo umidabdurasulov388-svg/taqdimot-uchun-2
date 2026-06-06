@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taqdimotga</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <header class="fixed top-0 left-0 right-0 z-10 bg-slate-900/80 backdrop-blur-md border-b border-slate-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="./O'zbekiston.html" class="text-2xl font-bold text-blue-600 hover:text-blue-400 transition-colors">
+          KUN.UZ
+        </a>
+        <!-- Navbar -->
+        <nav>
+          <ul class="hidden sm:flex items-center gap-1">
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 text-white bg-slate-800 transition-colors" href="./O'zbekiston.html">
+                O'zbekiston
+              </a>
+            </li>
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./Sport.html">
+                Sport
+              </a>
+            </li>
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./Jahon.html">
+                Jahon
+              </a>
+            </li>
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./Texnalogiya.html">
+                Texnalogiya
+              </a>
+            </li>
+          </ul>
+        </nav>
+        
+        <div class="hidden sm:block">
+          <a href="./contact.html" class="bg-brand-500 text-white text-sm font-semibold transition-colors bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+            Contact →
+          </a>
+        </div>
+        
+        <button class="sm:hidden p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" id="burger-btn" aria-label="Menyu" aria-expanded="false">
+          <!-- Burger icon — JS orqali o'zgaradi -->
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+        
+      </div>
+    </div>
+    
+    <div class="hidden sm:hidden border-t border-slate-800 bg-slate-950" id="mobile-menu">
+      <nav class="max-w-7xl mx-auto px-4 py-3 flex flex-col gap-1">
+        <a href="./O'zbekiston.html" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">O'zbekiston</a>
+        <a href="./Sport.html" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Sport</a>
+        <a href="./Jahon.html" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Jahon</a>
+        <a href="./Texnalogiya.html" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Texnalogiya</a>
+        <div class="pt-2 pb-1">
+          <a href="./contact.html" class="block text-center px-4 py-2.5 rounded-lg bg-blue-900 hover:bg-brand-600 text-white text-sm font-semibold transition-colors">
+            Contact →
+          </a>
+        </div>
+      </nav>
+    </div>
+    
+  </header>
+  
+  <main class="pt-24 pb-12">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="mb-12 border-l-4 border-blue-600 pl-5">
+        <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Yangiliklar Arxivi</h1>
+        <p class="mt-2 text-slate-400">Barcha ma'lumotlar to'liq va tahrirlanmagan holatda</p>
+      </div>
+      
+      <div class="flex flex-col gap-10">
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500/30 transition-all duration-300 shadow-2xl">
+          <div class="flex flex-col md:flex-row">
+            <div class="md:w-1/3">
+              <img src="./images1/yaxshi 1.png" alt="" class="w-full h-full object-cover min-h-[250px]">
+            </div>
+            <div class="p-8 md:w-2/3">
+              <h2 class="text-2xl font-bold text-blue-500 mb-4 leading-tight">O‘zbekiston og‘ir atletikachilari jahon chempionatidan 1 ta oltin, umumiy 5 ta medal bilan qaytdi</h2>
+              <div class="text-slate-300 leading-relaxed space-y-4">
+                <p>1-10 noyabr kunlari Turkmaniston poytaxti Ashxobod shahrida og‘ir atletika bo‘yicha jahon chempionati bo‘lib o‘tdi. Unda jahonning 88 mamlakatidan 600dan ziyod sportchilar ishtirok etdi. Bahslarda O‘zbekiston sharafini 12 nafar sportchi himoya qilib, 1 ta oltin, 1 ta kumush va 3 ta bronza medallarini qo‘lga kiritishdi.</p>
+                <p>12 noyabr kuni jahon chempionatida ishtirok etgan o‘zbekistonlik og‘ir atletikachilar O‘zbekistonga qaytib keldi. Ular Toshkentdagi janubiy vokzalda sport jamoatchiligi tomonidan tantanali ravishda kutib olindi.</p>
+                <p>Eslatib o‘tamiz, musobaqada -102 kg vazn toifasida qatnashgan Akbar Jo‘rayev dast ko‘tarishda jahon rekordini yangilab, oltin medalni qo‘lga kiritdi. -67 kg vazndagi Doston Yoqubov siltab ko‘tarishda kumush medal sohibiga aylandi. -109 kg vazn toifasida bellashuvlarda Ruslan Nuriddinov siltab ko‘tarishda bronza medaliga ega chiqdi. +109 kg vazn toifasida O‘zbekiston sharafini himoya qilgan Rustam Jangabayev siltab ko‘tarish va ikkikurash natijalariga ko‘ra bronza medallariga sazovor bo‘ldi.</p>
+                <p>-102 kg vazn toifasi vakili o‘zbekistonlik Akbar Jo‘rayev jahon chempionati kashfiyoti bo‘ldi. 19 yoshli sportchi kattalar o‘rtasidagi musobaqada oltin medalni qo‘lga kiritdi. U 2020 yilda 21 yoshga to‘ladi va ayni kuchga kirgan paytida Olimpiya o‘yinlarida ishtirok etishi mumkin.</p>
+                <p>Ma'lumot uchun, Tokio Olimpiadasiga reyting ochkolarini beruvchi musobaqalar 6 ta bo‘lib, Ashxobodda ularning dastlabkisi bo‘lib o‘tdi. Eslatib o‘tamiz, O‘zbekiston og‘ir atletika terma jamoasi Indoneziyada bo‘lib o‘tgan Osiyo o‘yinlarida ham 5 ta medalga (1 ta oltin, 2 ta kumush, 2 ta bronza) sazovor bo‘lgan edi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500/30 transition-all duration-300 shadow-2xl">
+          <div class="flex flex-col md:flex-row">
+            <div class="md:w-1/3">
+              <img src="./images1/yaxshi 2.png" alt="" class="w-full h-full object-cover min-h-[250px]">
+            </div>
+            <div class="p-8 md:w-2/3">
+              <h2 class="text-2xl font-bold text-blue-500 mb-4 leading-tight">Fan olimpiada g‘oliblariga 4 mlrd so‘m – o‘qib boyib ketish mumkinmi?</h2>
+              <div class="text-slate-300 leading-relaxed space-y-4">
+                <p>O‘zbekistonlik o‘quvchilar orasida xalqaro fan olimpiadalarida qatnashib, g‘olib bo‘lib qaytayotganlar yildan yilga ko‘paymoqda. G‘oliblarga 150, ularni tayyorlagan o‘qituvchiga 135 million so‘mgacha pul mukofotlari ajratilgan. Kun.uz fan olimpiadalarida g‘oliblarga beriladigan sovrin va imtiyozlarni bir joyga jamladi. Xalqaro miqyosdagi fan olimpiadalari asosan aniq va tabiiy fanlar yo‘nalishida o‘tkaziladi.</p>
+                <p>Maktabgacha va maktab ta’limi vazirligiga ko‘ra, o‘zbekistonlik maktab o‘quvchilari 2017 yildan beri IMO, ICHO, IBO, IPHO, IOI kabi xalqaro musobaqalarda ishtirok etib kelishadi. Shu vaqt davomida o‘quvchilar 4 ta oltin, 13 ta kumush va 20 ta bronza – jami 37 ta medalni qo‘lga kiritishgan. 2017 yilda mintaqaviy xalqaro olimpiadalarda jami 37 nafar o‘quvchi ishtirok etgan bo‘lsa, 2022 yilda bu ko‘rsatkich 308 nafarga yetgan.</p>
+                <p>Prezidentining qaroriga asosan, oltin medal uchun BHMning 500 baravari (150 mln), kumush uchun 300 baravari (90 mln), bronza uchun esa 200 baravari (60 mln) miqdorida pul mukofotlari beriladi. Shuningdek, g'oliblar OTMlarga imtihonsiz qabul qilinadi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500/30 transition-all duration-300 shadow-2xl p-8">
+          <h2 class="text-2xl font-bold text-blue-500 mb-6">Kam ta'minlangan oilalar qishloq joylarda uy-joy sotib olayotganda boshlang‘ich badallari to‘lab beriladi</h2>
+          <div class="flex flex-col lg:flex-row gap-8">
+            <img src="./images1/yaxshi 3.png" alt="" class="lg:w-1/2 rounded-xl object-cover">
+            <div class="text-slate-300 leading-relaxed space-y-4 lg:w-1/2">
+              <p>Qaror loyihasida prezidentning 2016 yil 21 oktabrdagi PQ–2639-son va 2017 yil 2 martdagi PQ–2812-son qarorlari bilan tasdiqlangan 2017–2021 yillarda qishloq joylarda yangilangan namunaviy loyihalar bo‘yicha arzon uy-joylar qurish dasturi doirasida 2019 yildan boshlab kam ta'minlangan oilalarga uy-joylar ajratish taklif etilgan.</p>
+              <p>Buning uchun namunaviy loyihalar bo‘yicha qurilayotgan ko‘p kvartirali uylar hamda maydoni 0,02 gektar bo‘lgan yer uchastkalarida joylashtiriladigan bir qavatli uylar ajratiladi. Moliyalashtirish Qoraqalpog‘iston Respublikasi va viloyatlar hokimliklarining byudjet mablag‘lari hamda tijorat banklarining ipoteka kreditlari hisobidan amalga oshiriladi.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden p-8 shadow-2xl">
+          <h2 class="text-2xl font-bold text-blue-500 mb-6">Milliy tibbiyot markazida O‘zbekistonda ilk marta noyob jarrohlik amaliyoti bajarildi</h2>
+          <img src="./images1/yaxshi 4.png" alt="" class="w-full h-80 object-cover rounded-2xl mb-6">
+          <div class="text-slate-300 leading-relaxed space-y-4">
+            <p>Milliy tibbiyot markazida Transplantologiya hamda Intervension va endovaskulyar xirurgiya bo‘limlari hamkorligida O‘zbekiston tarixida birinchi marta noyob jarrohlik amaliyoti muvaffaqiyatli amalga oshirildi. 53 yoshli bemorga aorta yoyi anevrizmasi qatlamlanishini endoprotezlash hamda chap uyqu arteriyasini o‘ng uyqu arteriyasiga shuntlash bo‘yicha ikki murakkab jarrohlik usuli bir vaqtning o‘zida qo‘llandi.</p>
+            <p>Ushbu usul davomida bemorning aorta devoridagi zaiflashgan va qatlamlangan qismi maxsus stenograf yordamida endoprotez orqali mustahkamlandi. Jarayon davomida invaziv bo‘lmagan, ya’ni katta kesiklar qilinmasdan, endoprotez aorta ichiga joylashtirilib, qon oqimi tiklandi va bemorning hayoti xavfsizligi ta’minlandi.</p>
+          </div>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden p-8 shadow-2xl">
+          <h2 class="text-2xl font-bold text-blue-500 mb-6">O‘zbekiston turizmdagi raqobat bardosh mamlakatlar reytingiga kiritilmadi</h2>
+          <div class="flex flex-col md:flex-row gap-6">
+            <img src="./images1/yaxshi 5.png" alt="" class="md:w-1/3 rounded-xl object-cover">
+            <div class="md:w-2/3 text-slate-300 leading-relaxed space-y-4">
+              <p>O‘zbekiston Respublikasi jahon sayyohlik bozorida o‘z o‘rnini mustahkamlab olgan, ammo sezilarli o‘sish haqida gap yuritishga erta. Turizm bo‘yicha raqobatbardosh mamlakatlar reytingida Qozog‘iston 85-o‘rin, Qirg‘iziston 116-o‘rin, Tojikiston 119-o‘rinni egallagani holda, O‘zbekiston bu reytingga kiritilmagan.</p>
+              <p>Butunjahon sayyohlik tashkiloti (UNWTO) ma'lumotlariga ko‘ra, turizm jahon tovarlar va xizmatlar eksportida to‘rtinchi o‘rinda turadi. O‘zbekiston sayyohlar kelishi borasida dunyo mamlakatlari orasida 150-o‘rinda qayd etilgan.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden p-8 shadow-2xl">
+          <h2 class="text-2xl font-bold text-blue-500 mb-4">O‘zbekiston IT sohasining bozor hajmi milliard dollarga yaqinlashmoqda</h2>
+          <img src="./images1/yaxshi 6.png" alt="" class="w-full h-64 object-cover rounded-xl mb-6">
+          <p class="text-slate-300 leading-relaxed">«Bugungi kunda «Raqamli O‘zbekiston – 2030» strategiyasi doirasida respublika oldida ulkan vazifalar turibdi. IT sohasining asosiy vazifasi tegishli xizmatlar eksporti hajmini yiliga besh milliard dollarga yetkazishdir. Mazkur jabhada 100 000 dan ortiq odam ishlaydi va bozor hajmi milliard dollarga yaqinlashmoqda. Yil oxiriga qadar IT xizmatlari eksporti hajmi 300 million dollarga yetishi kutilmoqda.»</p>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden p-8 shadow-2xl">
+          <h2 class="text-2xl font-bold text-blue-500 mb-4">O‘zbekistonda “Madaniyat va san'at fidokori” ko‘krak nishoni ta'sis etiladi</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <div class="text-slate-300 leading-relaxed space-y-4 italic text-sm border-r border-slate-800 pr-4">
+              <p>“Madaniyat va san'at fidokori” ko‘krak nishoni bilan O‘zbekiston madaniyati va san'ati rivojiga katta hissa qo‘shgan taniqli san'atkorlar, jahon miqyosidagi nufuzli ko‘rik-tanlov va festivallarda yuqori o‘rinlarni egallagan yoshlar taqdirlanadi.</p>
+              <p>Ko‘krak nishoni va uning guvohnomasi bayram kunlari arafasida Madaniyat vaziri tomonidan tantanali ravishda topshiriladi. Nomzodlar uchun obektivka, tavsifnoma va pasport nusxasi talab etiladi.</p>
+            </div>
+            <div class="text-slate-300 leading-relaxed space-y-4">
+              <img src="./images1/yaxshi 7.png" alt="" class="rounded-xl mb-4">
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden p-8 shadow-2xl">
+          <h2 class="text-2xl font-bold text-blue-500 mb-6">Prezident devonida jiddiy o‘zgarishlar</h2>
+          <div class="flex flex-col md:flex-row gap-8">
+            <div class="md:w-1/2">
+              <img src="./images1/yaxshi 8.png" alt="" class="rounded-2xl w-full object-cover shadow-lg">
+            </div>
+            <div class="md:w-1/2 text-slate-300 leading-relaxed space-y-4 text-sm">
+              <p>Prezident devoni prezident adminstratsiyasi etib qayta tashkil etiladi. Zaynilobiddin Shahobiddinovich Nizomiddinov administratsiya rahbari bo‘ladi. Endilikda davlat maslahatchisi instituti tugatilgan, davlat maslahatchilari prezident maslahatchilariga aylangan.</p>
+              <p>Qahramon Quronboyev hamda Xayriddin Sultonov boshqa ishga o‘tkazilgan. Sultonov davlat rahbari spichrayteri sifatida prezident ma’ruzalarini tayyorlashda davom etadi. Rustam Qosimov, Rustam Inoyatov va Viktor Mahmudov o‘z lavozimlariga qayta tayinlangan.</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+  </main>
+  
+  <footer class="bg-slate-900 border-t border-slate-800 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
+        
+        <div class="space-y-4">
+          <a href="#" class="text-2xl font-bold text-blue-600 hover:text-blue-400 transition-colors uppercase tracking-widest">
+            UMID ABDURASULOV
+          </a>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            O‘zbekiston va jahonning eng muhim yangiliklarini tezkor va xolis yetkazib beruvchi shaxsiy platforma. Biz bilan yangiliklar markazida bo‘ling.
+          </p>
+        </div>
+        
+        <div class="md:ml-auto">
+          <h3 class="text-white font-semibold mb-4 uppercase tracking-wider text-sm">Bo'limlar</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./O'zbekiston.html" class="text-blue-500 transition-colors">O'zbekiston</a></li>
+            <li><a href="./Sport.html" class="text-slate-400 hover:text-blue-500 transition-colors">Sport</a></li>
+            <li><a href="./Jahon.html" class="text-slate-400 hover:text-blue-500 transition-colors">Jahon</a></li>
+            <li><a href="./Texnalogiya.html" class="text-slate-400 hover:text-blue-500 transition-colors">Texnalogiya</a></li>
+          </ul>
+        </div>
+        
+        <div class="md:ml-auto">
+          <h3 class="text-white font-semibold mb-4 uppercase tracking-wider text-sm">
+            Obuna bo'ling
+          </h3>
+          <div class="flex gap-4">
+            <a href="https://t.me/UMIDABDURASULOV1" target="_blank" class="p-3 rounded-full bg-slate-800 text-slate-300 hover:bg-blue-600 hover:text-white transition-all duration-300 shadow-lg group">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.11.02-1.93 1.23-5.46 3.62-.51.35-.98.53-1.39.52-.46-.01-1.33-.26-1.98-.48-.8-.27-1.43-.42-1.37-.89.03-.25.38-.51 1.03-.78 4.04-1.76 6.74-2.92 8.09-3.48 3.85-1.6 4.64-1.88 5.17-1.89.11 0 .37.03.54.17.14.12.18.28.2.45-.02.07-.02.13-.03.19z"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com/u_abdurasulov1" target="_blank" class="p-3 rounded-full bg-slate-800 text-slate-300 hover:bg-pink-600 hover:text-white transition-all duration-300 shadow-lg group">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 UMID ABDURASULOV. Barcha huquqlar himoyalangan.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:underline">Maxfiylik siyosati</a>
+          <a href="#" class="hover:underline">Foydalanish shartlari</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="./main.js"></script>
+</body>
+</html>
